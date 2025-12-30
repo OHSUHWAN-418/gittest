@@ -11,5 +11,8 @@ public class GitController {
 		return a/b;
 	}
 
+	public String test() {
+		return "test";
+	}
 
 }
